@@ -1,6 +1,6 @@
 # BinaryHeaps.jl
 
-[![Build Status](https://github.com/SciML/BinaryHeaps.jl/workflows/CI/badge.svg)](https://github.com/SciML/BinaryHeaps.jl/actions?query=workflow%3ACI)
+[![Build Status](https://github.com/SciML/BinaryHeaps.jl/actions/workflows/Tests.yml/badge.svg)](https://github.com/SciML/BinaryHeaps.jl/actions/workflows/Tests.yml)
 
 Lightweight binary heap implementation extracted from
 [DataStructures.jl](https://github.com/JuliaCollections/DataStructures.jl)
